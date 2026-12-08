@@ -1,0 +1,6 @@
+data/frames/
+data/chroma_db/
+data/video_courante.txt
+data/
+.venv/
+__pycache__/
